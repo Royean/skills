@@ -1,3 +1,38 @@
+# Royean 的 Agent 技能库
+
+基于 [mattpocock/skills](https://github.com/mattpocock/skills) 的个人 fork，集中保存当前本地使用的独立技能与配套资源。
+
+- [完整分类目录](CATALOG.md)：47 个本地技能入口和 2 个角色依赖。
+- [来源与许可](SOURCES.md)：导入范围、第三方许可及归档调整。
+- [机器可读清单](catalog.json)：本地来源、目标目录与文件摘要。
+
+| 分类 | 目录 |
+| --- | --- |
+| 软件工程 | [engineering](skills/engineering/README.md) |
+| 思考与协作 | [productivity](skills/productivity/README.md) |
+| 自动化与工具 | [automation](skills/automation/README.md) |
+| 逆向分析 | [reverse-engineering](skills/reverse-engineering/README.md) |
+| 知识与资料 | [knowledge](skills/knowledge/README.md) |
+| 投资与财务 | [finance](skills/finance/README.md) |
+| 健康管理 | [health](skills/health/README.md) |
+| 内容与视频 | [content](skills/content/README.md) |
+| 产品与项目 | [product](skills/product/README.md) |
+| 生活事务 | [life](skills/life/README.md) |
+
+## 使用归档技能
+
+每个技能以其目录中的 `SKILL.md` 为入口，配套的参考资料、脚本、资源和模板保存在同一技能目录。按分类目录选择需要的技能，将完整技能目录安装或链接到所用 Agent 的技能目录。
+
+本次整理只写入仓库，现有本地安装目录保持原样。知衡、Inflow、事件中台、Orca、REA 等技能仍需要对应工具与连接；凭据由使用环境提供。
+
+Matt 的 27 个同名技能复用上游目录；4 处本地版本差异保存在 `local-variants/`，详见[完整目录](CATALOG.md#本地版本差异)。团队共享方法另存为 `team-wayfinder`。Codex 内置 `.system` 技能和插件托管的技能继续由各自安装源管理。
+
+仓库原有的插件清单与下方安装命令面向 Matt 的上游技能集；新增个人分类通过本页目录访问，不包含在上游插件包中。
+
+---
+
+以下保留 Matt Pocock 的上游介绍与安装说明。
+
 <p>
   <a href="https://www.aihero.dev/s/skills-newsletter">
     <picture>

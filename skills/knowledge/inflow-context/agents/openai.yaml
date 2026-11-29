@@ -1,0 +1,4 @@
+interface:
+  display_name: "Inflow 上下文检索"
+  short_description: "按目录与关键词查找 Inflow 云端资料，读取必要原文并引用来源"
+  default_prompt: "使用 $inflow-context 查找与当前任务相关的 Inflow 资料，核对原文并引用来源。"

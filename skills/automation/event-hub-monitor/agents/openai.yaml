@@ -1,0 +1,12 @@
+interface:
+  display_name: "事件中台监控"
+  short_description: "查询近期事件与投递步骤，按持久化游标监控新增事件和状态变化"
+  default_prompt: "使用 $event-hub-monitor 查看近期事件，检查筛选和投递异常。"
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "event-hub-monitor"
+      description: "事件中台只读监控工具，认证在客户端单独配置"
+      transport: "streamable_http"
+      url: "https://vivid-dream.online/loop/mcp"

@@ -1,2 +1,10 @@
 node_modules
 .claude
+
+# Local library working files
+.DS_Store
+__pycache__/
+*.pyc
+.env
+.env.local
+.venv/

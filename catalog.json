@@ -1,0 +1,443 @@
+{
+  "schema_version": 1,
+  "upstream": "https://github.com/mattpocock/skills",
+  "upstream_commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+  "local_skill_count": 47,
+  "included_dependency_count": 2,
+  "entries": [
+    {
+      "name": "event-hub-monitor",
+      "category": "automation",
+      "path": "skills/automation/event-hub-monitor",
+      "source": "~/.codex/skills/event-hub-monitor",
+      "disposition": "import",
+      "file_count": 2,
+      "bytes": 6247,
+      "sha256": "ed408e38cab0d8b2f2c51d4d215916c1ad1c90ffd3f90a465420eb83cd886d66"
+    },
+    {
+      "name": "orca-cli",
+      "category": "automation",
+      "path": "skills/automation/orca-cli",
+      "source": "~/.agents/skills/orca-cli",
+      "disposition": "import",
+      "file_count": 1,
+      "bytes": 3797,
+      "sha256": "32951312c7fd844f3250abcc90c1a1d81b9f7e639283309709d0b13bf4a357b5"
+    },
+    {
+      "name": "orca-computer-use",
+      "category": "automation",
+      "path": "skills/automation/orca-computer-use",
+      "source": "~/.agents/skills/orca-computer-use",
+      "disposition": "import",
+      "file_count": 1,
+      "bytes": 3495,
+      "sha256": "061020779498f4cfc66af7ab3528db59c446eec2f04469a13ce41baacd144ffe"
+    },
+    {
+      "name": "orchestration",
+      "category": "automation",
+      "path": "skills/automation/orchestration",
+      "source": "~/.agents/skills/orchestration",
+      "disposition": "import",
+      "file_count": 1,
+      "bytes": 4350,
+      "sha256": "53ea21d87db40172244861b237a2719d34b19f6903b9c927663b48722f312ecd"
+    },
+    {
+      "name": "content-planner",
+      "category": "content",
+      "path": "skills/content/content-planner",
+      "source": "~/.codex/team-roles/agents/roles/content-planner",
+      "disposition": "import",
+      "file_count": 2,
+      "bytes": 3191,
+      "sha256": "0974e765954f0449bf4b3177ce5ef5702c50e57e1711b5a7ed0f8a2df0d20960"
+    },
+    {
+      "name": "deadpan-manual",
+      "category": "content",
+      "path": "skills/content/deadpan-manual",
+      "source": "~/.codex/skills/deadpan-manual",
+      "disposition": "import",
+      "file_count": 4,
+      "bytes": 17149,
+      "sha256": "a325eaedd0a47829c34f48e4f8db6ddc5cdf82985bf2ab18d48c8f64b9536211"
+    },
+    {
+      "name": "social-media-agent",
+      "category": "content",
+      "path": "skills/content/social-media-agent",
+      "source": "~/.codex/team-roles/agents/roles/social-media-agent",
+      "disposition": "import",
+      "file_count": 2,
+      "bytes": 3168,
+      "sha256": "be065594f33d3625fd316b56e9f896c7df251c0c2414174d6c9e316f4db8b413"
+    },
+    {
+      "name": "video-editor",
+      "category": "content",
+      "path": "skills/content/video-editor",
+      "source": "~/.codex/team-roles/agents/roles/video-editor",
+      "disposition": "import",
+      "file_count": 2,
+      "bytes": 8474,
+      "sha256": "6bcf4521e18f5fe701790b9c4833b8aca5dbae707208565f028fa71ece84238d"
+    },
+    {
+      "name": "video-shotcraft",
+      "category": "content",
+      "path": "skills/content/video-shotcraft",
+      "source": "~/.codex/skills/video-shotcraft",
+      "disposition": "import",
+      "file_count": 989,
+      "bytes": 54846414,
+      "sha256": "58a6176ff3858e6306c2deca5be45d1524c81eaec030a08842f4b1a53111ba0b"
+    },
+    {
+      "name": "video-talkcraft",
+      "category": "content",
+      "path": "skills/content/video-talkcraft",
+      "source": "~/.codex/skills/video-talkcraft",
+      "disposition": "import",
+      "file_count": 927,
+      "bytes": 36421055,
+      "sha256": "b255f371b80e5269a50da2d775f35b170c9424ff6866d1ca4d64e6886560aa4e"
+    },
+    {
+      "name": "ask-matt",
+      "category": "engineering",
+      "path": "skills/engineering/ask-matt",
+      "source": "~/.codex/skills/ask-matt",
+      "disposition": "reuse-upstream"
+    },
+    {
+      "name": "code-review",
+      "category": "engineering",
+      "path": "skills/engineering/code-review",
+      "source": "~/.codex/skills/code-review",
+      "disposition": "reuse-upstream"
+    },
+    {
+      "name": "codebase-design",
+      "category": "engineering",
+      "path": "skills/engineering/codebase-design",
+      "source": "~/.codex/skills/codebase-design",
+      "disposition": "reuse-upstream"
+    },
+    {
+      "name": "diagnosing-bugs",
+      "category": "engineering",
+      "path": "skills/engineering/diagnosing-bugs",
+      "source": "~/.codex/skills/diagnosing-bugs",
+      "disposition": "reuse-upstream"
+    },
+    {
+      "name": "domain-modeling",
+      "category": "engineering",
+      "path": "skills/engineering/domain-modeling",
+      "source": "~/.codex/skills/domain-modeling",
+      "disposition": "reuse-upstream",
+      "local_variant": "local-variants/domain-modeling.patch"
+    },
+    {
+      "name": "grill-with-docs",
+      "category": "engineering",
+      "path": "skills/engineering/grill-with-docs",
+      "source": "~/.codex/skills/grill-with-docs",
+      "disposition": "reuse-upstream"
+    },
+    {
+      "name": "implement",
+      "category": "engineering",
+      "path": "skills/engineering/implement",
+      "source": "~/.codex/skills/implement",
+      "disposition": "reuse-upstream"
+    },
+    {
+      "name": "implement-spec",
+      "category": "engineering",
+      "path": "skills/engineering/implement-spec",
+      "source": "~/.codex/skills/implement-spec",
+      "disposition": "reuse-upstream"
+    },
+    {
+      "name": "improve-codebase-architecture",
+      "category": "engineering",
+      "path": "skills/engineering/improve-codebase-architecture",
+      "source": "~/.codex/skills/improve-codebase-architecture",
+      "disposition": "reuse-upstream"
+    },
+    {
+      "name": "pr",
+      "category": "engineering",
+      "path": "skills/engineering/pr",
+      "source": "~/.codex/skills/pr",
+      "disposition": "reuse-upstream"
+    },
+    {
+      "name": "prototype",
+      "category": "engineering",
+      "path": "skills/engineering/prototype",
+      "source": "~/.codex/skills/prototype",
+      "disposition": "reuse-upstream"
+    },
+    {
+      "name": "research",
+      "category": "engineering",
+      "path": "skills/engineering/research",
+      "source": "~/.codex/skills/research",
+      "disposition": "reuse-upstream"
+    },
+    {
+      "name": "retro",
+      "category": "engineering",
+      "path": "skills/engineering/retro",
+      "source": "~/.codex/skills/retro",
+      "disposition": "reuse-upstream"
+    },
+    {
+      "name": "setup-matt-pocock-skills",
+      "category": "engineering",
+      "path": "skills/engineering/setup-matt-pocock-skills",
+      "source": "~/.codex/skills/setup-matt-pocock-skills",
+      "disposition": "reuse-upstream"
+    },
+    {
+      "name": "tdd",
+      "category": "engineering",
+      "path": "skills/engineering/tdd",
+      "source": "~/.codex/skills/tdd",
+      "disposition": "reuse-upstream"
+    },
+    {
+      "name": "to-spec",
+      "category": "engineering",
+      "path": "skills/engineering/to-spec",
+      "source": "~/.codex/skills/to-spec",
+      "disposition": "reuse-upstream"
+    },
+    {
+      "name": "to-tickets",
+      "category": "engineering",
+      "path": "skills/engineering/to-tickets",
+      "source": "~/.codex/skills/to-tickets",
+      "disposition": "reuse-upstream",
+      "local_variant": "local-variants/to-tickets.patch"
+    },
+    {
+      "name": "triage",
+      "category": "engineering",
+      "path": "skills/engineering/triage",
+      "source": "~/.codex/skills/triage",
+      "disposition": "reuse-upstream"
+    },
+    {
+      "name": "wayfinder",
+      "category": "engineering",
+      "path": "skills/engineering/wayfinder",
+      "source": "~/.codex/skills/wayfinder",
+      "disposition": "reuse-upstream",
+      "local_variant": "local-variants/wayfinder.patch"
+    },
+    {
+      "name": "wizard",
+      "category": "engineering",
+      "path": "skills/engineering/wizard",
+      "source": "~/.codex/skills/wizard",
+      "disposition": "reuse-upstream"
+    },
+    {
+      "name": "investment-advisor",
+      "category": "finance",
+      "path": "skills/finance/investment-advisor",
+      "source": "~/.codex/team-roles/agents/roles/investment-advisor",
+      "disposition": "import",
+      "file_count": 2,
+      "bytes": 3940,
+      "sha256": "4deaa49b0658fdbba00ae877717d335fff7a5a2858e2729a50aee7a33d9e6544"
+    },
+    {
+      "name": "portfolio-price-refresh",
+      "category": "finance",
+      "path": "skills/finance/portfolio-price-refresh",
+      "source": "~/.codex/skills/portfolio-price-refresh",
+      "disposition": "import",
+      "file_count": 2,
+      "bytes": 2962,
+      "sha256": "f98ca5626552b0dcf630697a0850628b5869dc85a199fdb34cfa0d2fa5247b7f"
+    },
+    {
+      "name": "family-doctor",
+      "category": "health",
+      "path": "skills/health/family-doctor",
+      "source": "~/.codex/team-roles/agents/roles/family-doctor",
+      "disposition": "import",
+      "file_count": 2,
+      "bytes": 3871,
+      "sha256": "5d8b9240d99e08e8e41eb1c5c41d37377ea8c30d0b213f0b1e8c02ad02c20581"
+    },
+    {
+      "name": "zhiheng",
+      "category": "health",
+      "path": "skills/health/zhiheng",
+      "source": "~/.codex/skills/zhiheng",
+      "disposition": "import",
+      "file_count": 1,
+      "bytes": 18106,
+      "sha256": "acd2cf49ddc503c9818033c9a50a9ff23f492da7119d919ee64293f4daf22e6e"
+    },
+    {
+      "name": "inflow-context",
+      "category": "knowledge",
+      "path": "skills/knowledge/inflow-context",
+      "source": "~/.codex/skills/inflow-context",
+      "disposition": "import",
+      "file_count": 5,
+      "bytes": 25647,
+      "sha256": "99dc82bdac85afa4f2fbc75bff34c3ffe9d6b9f1bac1f8c40628412f09bbfe2c"
+    },
+    {
+      "name": "buy-groceries",
+      "category": "life",
+      "path": "skills/life/buy-groceries",
+      "source": "~/.codex/team-roles/agents/specialties/buy-groceries",
+      "disposition": "import",
+      "file_count": 1,
+      "bytes": 4047,
+      "sha256": "43711d7987c3a974f59bae7de459c1fe28658ae7cb5485063be5092633523e7d"
+    },
+    {
+      "name": "life-butler",
+      "category": "life",
+      "path": "skills/life/life-butler",
+      "source": "~/.codex/team-roles/agents/roles/life-butler",
+      "disposition": "import",
+      "file_count": 3,
+      "bytes": 6468,
+      "sha256": "c2ce6b179f5f42305dc6e2e18b1f20fa20bc7a1d886737394c2163985eeb818d"
+    },
+    {
+      "name": "product-manager",
+      "category": "product",
+      "path": "skills/product/product-manager",
+      "source": "~/.codex/team-roles/agents/roles/product-manager",
+      "disposition": "import",
+      "file_count": 3,
+      "bytes": 8340,
+      "sha256": "55a83a5584e9c09f57782bef02493c210f3e0c4e30411b09a28e873d875c55a9"
+    },
+    {
+      "name": "team-wayfinder",
+      "category": "product",
+      "path": "skills/product/team-wayfinder",
+      "source": "~/.codex/team-roles/agents/shared/skills/wayfinder",
+      "disposition": "import",
+      "file_count": 1,
+      "bytes": 8100,
+      "sha256": "db7994260838de0cf797bd0a848d801cc24b20feed4ac0853e92083cbf981765"
+    },
+    {
+      "name": "ui-ux-designer",
+      "category": "product",
+      "path": "skills/product/ui-ux-designer",
+      "source": "~/.codex/team-roles/agents/roles/ui-ux-designer",
+      "disposition": "import",
+      "file_count": 2,
+      "bytes": 1440,
+      "sha256": "7835157cdf313c469891aef08146edfcdbad34cda581af516a8a24f51c52fa8a"
+    },
+    {
+      "name": "work-assistant",
+      "category": "product",
+      "path": "skills/product/work-assistant",
+      "source": "~/.codex/team-roles/agents/roles/work-assistant",
+      "disposition": "import",
+      "file_count": 2,
+      "bytes": 1923,
+      "sha256": "30a039a4f5fab156786ddbf0a9eebdca6b6a1ba846ed7d66b006d65ae2efb28c"
+    },
+    {
+      "name": "grill-me",
+      "category": "productivity",
+      "path": "skills/productivity/grill-me",
+      "source": "~/.codex/skills/grill-me",
+      "disposition": "reuse-upstream"
+    },
+    {
+      "name": "grilling",
+      "category": "productivity",
+      "path": "skills/productivity/grilling",
+      "source": "~/.codex/skills/grilling",
+      "disposition": "reuse-upstream",
+      "local_variant": "local-variants/grilling.patch"
+    },
+    {
+      "name": "handoff",
+      "category": "productivity",
+      "path": "skills/productivity/handoff",
+      "source": "~/.codex/skills/handoff",
+      "disposition": "reuse-upstream"
+    },
+    {
+      "name": "teach",
+      "category": "productivity",
+      "path": "skills/productivity/teach",
+      "source": "~/.codex/skills/teach",
+      "disposition": "reuse-upstream"
+    },
+    {
+      "name": "to-questionnaire",
+      "category": "productivity",
+      "path": "skills/productivity/to-questionnaire",
+      "source": "~/.codex/skills/to-questionnaire",
+      "disposition": "reuse-upstream"
+    },
+    {
+      "name": "wait-what",
+      "category": "productivity",
+      "path": "skills/productivity/wait-what",
+      "source": "~/.codex/skills/wait-what",
+      "disposition": "reuse-upstream"
+    },
+    {
+      "name": "writing-for-agents",
+      "category": "productivity",
+      "path": "skills/productivity/writing-for-agents",
+      "source": "~/.codex/skills/writing-for-agents",
+      "disposition": "reuse-upstream"
+    },
+    {
+      "name": "reverse-engineer-anything",
+      "category": "reverse-engineering",
+      "path": "skills/reverse-engineering/reverse-engineer-anything",
+      "source": "~/.agents/skills/reverse-engineer-anything",
+      "disposition": "import",
+      "file_count": 7,
+      "bytes": 74505,
+      "sha256": "fd412fc0ec5af1e9d361009bd02946ab4ad68a1d28730004bcbdc29310989aee"
+    }
+  ],
+  "adjustments": {
+    "skills/life/life-butler/SKILL.md": "更新分类移动后的相对引用",
+    "skills/life/life-butler/skills/README.md": "更新分类移动后的相对引用",
+    "skills/product/product-manager/SKILL.md": "更新分类移动后的相对引用",
+    "skills/product/product-manager/skills/README.md": "更新分类移动后的相对引用",
+    "skills/product/work-assistant/SKILL.md": "更新分类移动后的相对引用",
+    "skills/product/work-assistant/skills/README.md": "更新分类移动后的相对引用",
+    "skills/product/team-wayfinder/SKILL.md": "将团队版名称改为 team-wayfinder，保留独立方法，避免与 Matt 版 wayfinder 重名",
+    "skills/content/video-shotcraft/README_JA.md": "去除上游 Star History 图片 URL 的 sealed_token 参数",
+    "skills/content/video-shotcraft/README.md": "去除上游 Star History 图片 URL 的 sealed_token 参数",
+    "skills/content/video-shotcraft/README_CN.md": "去除上游 Star History 图片 URL 的 sealed_token 参数",
+    "skills/content/video-editor/skills/README.md": "补充本仓库视频技能的相对链接",
+    "skills/content/social-media-agent/skills/README.md": "将旧仓库与旧角色目录的文字路径改为本库 deadpan-manual 和视频剪辑师索引链接",
+    "skills/content/content-planner/skills/README.md": "将旧仓库写作技能文字路径改为本库 deadpan-manual 链接"
+  },
+  "excluded": [
+    "Codex .system skills",
+    "Plugin-managed skills and plugin caches",
+    "Dependencies, caches, rendered outputs ignored by source skills, local .env files"
+  ],
+  "imported_ignored_file_count": 0
+}

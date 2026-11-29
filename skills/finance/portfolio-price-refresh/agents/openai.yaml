@@ -1,0 +1,4 @@
+interface:
+  display_name: "投资组合净值更新"
+  short_description: "核对基金净值与股票收盘价，更新持仓盈亏和组合估值"
+  default_prompt: "使用 $portfolio-price-refresh 更新我的投资组合行情和净值，并核对持仓盈亏。"

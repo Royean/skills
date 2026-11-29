@@ -1,3 +1,9 @@
+# Personal fork scope
+
+This fork also archives Royean's installed skills. `CATALOG.md` and `catalog.json` index the local collection. The additional buckets (`automation`, `content`, `finance`, `health`, `knowledge`, `life`, `product`, `reverse-engineering`) are library categories, outside the upstream promoted plugin set. Their bucket READMEs list all skills; `ask-matt` continues to route the upstream engineering and productivity set. Preserve imported license and attribution files. Keep local installations unchanged when organizing this repository.
+
+The original upstream conventions follow and apply to the upstream buckets and plugin.
+
 Skills are organized into bucket folders under `skills/`:
 
 - `engineering/`: daily code work

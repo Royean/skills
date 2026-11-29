@@ -1,0 +1,11 @@
+--- a/skills/engineering/to-tickets/SKILL.md
++++ b/skills/engineering/to-tickets/SKILL.md
+@@ -85,7 +85,7 @@
+ 
+ ## Parent
+ 
+-The parent issue's title followed by its reference on the tracker.
++A reference to the parent issue on the tracker (if the source was an existing issue, otherwise omit this section).
+ 
+ ## What to build
+ 

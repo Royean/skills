@@ -1,0 +1,4 @@
+interface:
+  display_name: "冷峻幽默说明书"
+  short_description: "用严肃说明书口吻写人类观察，保留冷幽默与温柔底色，配套文字卡片和草稿流程"
+  default_prompt: "使用 $deadpan-manual，把这个主题写成冷峻而幽默的说明书；需要小红书上传时只保存草稿。"
