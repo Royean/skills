@@ -2,7 +2,7 @@
   "schema_version": 1,
   "upstream": "https://github.com/mattpocock/skills",
   "upstream_commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
-  "local_skill_count": 47,
+  "local_skill_count": 49,
   "included_dependency_count": 2,
   "entries": [
     {
@@ -86,6 +86,16 @@
       "sha256": "6bcf4521e18f5fe701790b9c4833b8aca5dbae707208565f028fa71ece84238d"
     },
     {
+      "name": "video-preprod-align",
+      "category": "content",
+      "path": "skills/content/video-preprod-align",
+      "source": "skills/content/video-preprod-align",
+      "disposition": "local-created",
+      "file_count": 3,
+      "bytes": 14394,
+      "sha256": "96fedf8b1c9ef5d5707fb60fdfe0003fb0cfa211e293b6418aeb68df3dedd6dc"
+    },
+    {
       "name": "video-shotcraft",
       "category": "content",
       "path": "skills/content/video-shotcraft",
@@ -104,6 +114,16 @@
       "file_count": 927,
       "bytes": 36421055,
       "sha256": "b255f371b80e5269a50da2d775f35b170c9424ff6866d1ca4d64e6886560aa4e"
+    },
+    {
+      "name": "video-visual-craft",
+      "category": "content",
+      "path": "skills/content/video-visual-craft",
+      "source": "skills/content/video-visual-craft",
+      "disposition": "local-created",
+      "file_count": 5,
+      "bytes": 41346,
+      "sha256": "36d285196710bbaaf016cef83967a6ce9b5b902f4a343ef422b1f2d18d5a1df2"
     },
     {
       "name": "ask-matt",

@@ -1,6 +1,6 @@
 # 本地技能目录
 
-收录 47 个本地独立技能入口，以及角色引用的 2 个配套技能。Matt Pocock 的同名技能复用 fork 中已有目录，其他技能按用途导入。原有 misc、in-progress 等上游分类继续保留。
+收录 49 个本地独立技能入口，以及角色引用的 2 个配套技能。Matt Pocock 的同名技能复用 fork 中已有目录，其他技能按用途导入。原有 misc、in-progress 等上游分类继续保留。
 
 ## 软件工程（20）
 
@@ -74,7 +74,7 @@
 | [family-doctor](skills/health/family-doctor/SKILL.md) | 整理健康资料、检查报告和就医准备 | 本地导入 |
 | [zhiheng](skills/health/zhiheng/SKILL.md) | 通过知衡 MCP 查询和记录健康事项 | 本地导入 |
 
-## 内容与视频（6）
+## 内容与视频（8）
 
 | 技能 | 用途 | 归档方式 |
 | --- | --- | --- |
@@ -82,8 +82,10 @@
 | [deadpan-manual](skills/content/deadpan-manual/SKILL.md) | 创作中文人类观察、生活讽刺文章与文字卡片 | 本地导入 |
 | [social-media-agent](skills/content/social-media-agent/SKILL.md) | 处理平台适配、发布准备、排期与运营反馈 | 本地导入 |
 | [video-editor](skills/content/video-editor/SKILL.md) | 整理素材、剪辑、字幕音频与成片工程交付 | 本地导入 |
+| [video-preprod-align](skills/content/video-preprod-align/SKILL.md) | 开工前与用户分轮对齐视频的材质世界、视觉隐喻、声音素材与逐镜多维规格书 | 本地新建 |
 | [video-shotcraft](skills/content/video-shotcraft/SKILL.md) | 用真实页面、镜头配方与 Remotion 制作产品视频 | 本地导入 |
 | [video-talkcraft](skills/content/video-talkcraft/SKILL.md) | 将中文口播稿与成品配音制作为 Remotion 视频 | 本地导入 |
+| [video-visual-craft](skills/content/video-visual-craft/SKILL.md) | 14 维视频画面导演标准、参考片深拆、PBR 去 UI 化电影质感管线与 6 问评审 | 本地新建 |
 
 ## 产品与项目（4）
 
