@@ -82,8 +82,8 @@
       "source": "~/.codex/team-roles/agents/roles/video-editor",
       "disposition": "import",
       "file_count": 2,
-      "bytes": 8474,
-      "sha256": "6bcf4521e18f5fe701790b9c4833b8aca5dbae707208565f028fa71ece84238d"
+      "bytes": 9517,
+      "sha256": "6b4c0a53a7a60cd6dbd249220875bf5133a83b07ea3074adc21aab6b1143cf87"
     },
     {
       "name": "video-preprod-align",
@@ -92,8 +92,8 @@
       "source": "skills/content/video-preprod-align",
       "disposition": "local-created",
       "file_count": 3,
-      "bytes": 14394,
-      "sha256": "96fedf8b1c9ef5d5707fb60fdfe0003fb0cfa211e293b6418aeb68df3dedd6dc"
+      "bytes": 17018,
+      "sha256": "caa567bd462eef6558de8e7ee2b9c1830f20d05b97ee9dd82f6984cca3200e9b"
     },
     {
       "name": "video-shotcraft",
@@ -122,8 +122,8 @@
       "source": "skills/content/video-visual-craft",
       "disposition": "local-created",
       "file_count": 5,
-      "bytes": 41346,
-      "sha256": "36d285196710bbaaf016cef83967a6ce9b5b902f4a343ef422b1f2d18d5a1df2"
+      "bytes": 44054,
+      "sha256": "eeefc0905a8775b2a094af193d808104d370c292eaffcd5ed571e62c1614401e"
     },
     {
       "name": "ask-matt",

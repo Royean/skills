@@ -51,11 +51,12 @@ description: >-
 5. **切得顺不顺**：跨镜视线有没有断崖跳转？转场是不是契合物理材质而非机械淡入淡出？
 6. **手机看得清吗**：字号、线宽、印章与蚀刻字对比度、浅色幕字幕暗角、平台 UI 安全区是否全部过关？
 
-### 模式 D：电影级 PBR 质感落地管线与单镜样片验收
-当代码实现的 3D/动效画面显扁平、像塑料或像 PPT，或准备启动高质感 Remotion + Three.js 制作时，加载 [references/photoreal-pbr-pipeline.md](./references/photoreal-pbr-pipeline.md) 并严格执行：
+### 模式 D：电影级 PBR 质感落地管线与 5 阶段工作室闭环
+当代码实现的 3D/动效画面显扁平、像塑料或像 PPT，或准备启动高质感 Remotion + Three.js 长片制作时，加载 [references/photoreal-pbr-pipeline.md](./references/photoreal-pbr-pipeline.md) 并严格执行：
 1. **5 层混合质感管线**：先备影棚级实拍 PBR 纹理（并派生 `bumpMap`/`roughnessMap`/Baked AO/Contact Shadow，配合 Remotion `delayRender` 锁帧）-> 全倒角 `ExtrudeGeometry`/`LatheGeometry` 精密建模与低饱和配色 -> 带深黑负补光旗板的棚拍 HDRI + `ShadowMaterial` 与贴地接触影双层投影 -> 100% 物理去 UI 化容器（四铆钉激光蚀刻铭牌、滚花旋钮、磨损红章、台面细引出线）-> 最顶层高频胶片颗粒与暗角空气层融合。
-2. **单镜垂直切片先行**：先挑 1 个最具代表性的核心镜头做独立样片（保留原全片不动，带完整配音、拟音与字幕），并输出旧版/新版同帧左右对比图拍板，再铺开全片。
-3. **导演规格 x 独立执行 Agent x 逐帧验收闭环**：由主会话筹备纹理并固化工程规格书，再派发**带全新上下文窗口（fresh context window）**的执行 Agent（如 Codex、Pi Agent 等）完成编码、6 张全高清静帧自检与成片封装；完成后由主会话逐帧做模式 C 视觉验收，小瑕疵就地外科微修重渲并交付。
+2. **Voice-First 音轨锁帧**：先定稿并输出真人录音提词稿，待用户录完原始干声并经 `video-editor` + `video-talkcraft` 精剪口误/静音、统一 `-16 LUFS` 响度并字级对齐锁死 `timing.ts` 后，再大规模制作分镜动画。
+3. **Asset-First 独立 3D 资产库与转盘验收**：将跨镜复用的 PBR 材质、3D 道具工厂与物理容器抽入独立目录（`src/assets/materials/`、`props/`、`surfaces/`），暴露纯参数化动画接口，先通过 `AssetTurntable` 多角度转盘验收统一造型与质感，彻底消除跨镜穿帮与重复建模。
+4. **单镜定调 + 全新上下文并行装配验收**：从资产库拼装 1 个核心镜头跑通单镜垂直切片与同帧对比图；定调后将各幕分别派发给**带全新上下文窗口（fresh context window）**的执行 Agent（如 Codex、Pi Agent 等）并行装配，由主会话逐镜 6 问目检并就地外科微修交付。
 
 ## 与本库其他视频技能的分工
 

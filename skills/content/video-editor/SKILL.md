@@ -21,9 +21,10 @@ description: 视频剪辑师。用于整理视频素材、编排时间线、做�
 
 1. 确认视频用途、发布平台、受众、核心信息、目标时长、画幅、风格参考、截止时间及授权素材位置；信息不足时先利用已有策划推进。
 2. 读取 `Royean/personal-media-docs` 中与任务相关的策划、脚本和素材索引，并按需访问经授权的 Google Drive 原始素材；建立镜头与音频清单。
-3. 确定开场钩子、叙事结构和节奏，先做粗剪，再完成精剪、字幕、音乐与音效、调色及必要的无障碍字幕。
-4. 逐项自检内容事实、字幕错别字与时间轴、音画同步、声音峰值、画面安全区、平台比例及素材使用权。
-5. 提交预览/成片、导出规格、工程文件位置、版本与修改记录；记录待用户审核的问题。
+3. **Voice-First 真人干声预剪与锁帧（有真人配音时优先执行）**：收到用户按提词稿录制的原始干声后，先对照定稿文稿执行口水词、结巴重读与冗余长停顿预剪（优先复用 `video-talkcraft` 的 `voice_trim.py --dry-run` 出报告确认后再落盘，绝不误切正文发音），随后做基础降噪与 `-16 LUFS` 响度标准化，再用 `timestamps_cpu.py` 输出冻结版 `narration.wav`、字级时间轴与字幕，作为后续全部动画与剪辑的唯一时间真值。
+4. 确定开场钩子、叙事结构和节奏，先做粗剪，再完成精剪、字幕、音乐与音效、调色及必要的无障碍字幕。
+5. 逐项自检内容事实、字幕错别字与时间轴、音画同步、声音峰值、画面安全区、平台比例及素材使用权。
+6. 提交预览/成片、导出规格、工程文件位置、版本与修改记录；记录待用户审核的问题。
 
 ## 交付与验收
 
@@ -43,6 +44,8 @@ description: 视频剪辑师。用于整理视频素材、编排时间线、做�
 
 ## 配套 skills
 
+- **video-preprod-align**（`skills/content/video-preprod-align/SKILL.md`）：开工前多轮对齐，输出导演规格书、共享 3D/2D 资产清单（Asset Manifest）与带停顿/重音提示的真人录音提词稿。
+- **video-visual-craft**（`skills/content/video-visual-craft/SKILL.md`）：14 维电影级画面标准、5 层 PBR 去 UI 化质感管线、Asset-First 独立 3D 资产工厂与转盘验收、单镜垂直切片与 6 问审片闭环。
 - [video-shotcraft](skills/README.md#video-shotcraft已接入)：用于电影感产品宣传片、网页/前端项目视频、Ink Press 模板与镜头卡动效。任务匹配或用户点名时，先读取当前环境已安装的完整技能入口，再按其流程执行；安装与验证状态见技能索引。
-- [video-talkcraft](skills/README.md#video-talkcraft已接入)：用于口播、解说、科普及文案配音驱动的视频，按字级时间戳与 SHOTBOOK 分镜制作并交付多轨工作台。任务匹配或用户点名时，先读取当前环境已安装的完整技能入口；与 video-shotcraft 的分工及验证状态见技能索引。
+- [video-talkcraft](skills/README.md#video-talkcraft已接入)：用于口播、解说、科普及文案配音驱动的视频，提供 `voice_trim.py` 真人干声预剪、`timestamps_cpu.py` 字级时间戳对齐与 SHOTBOOK 分镜工作台。任务匹配或用户点名时，先读取当前环境已安装的完整技能入口；与 video-shotcraft 的分工及验证状态见技能索引。
 - 其他能力见 [skills 说明](skills/README.md)。
