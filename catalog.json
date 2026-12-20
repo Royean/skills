@@ -2,7 +2,7 @@
   "schema_version": 1,
   "upstream": "https://github.com/mattpocock/skills",
   "upstream_commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
-  "local_skill_count": 49,
+  "local_skill_count": 50,
   "included_dependency_count": 2,
   "entries": [
     {
@@ -64,6 +64,16 @@
       "file_count": 4,
       "bytes": 17149,
       "sha256": "a325eaedd0a47829c34f48e4f8db6ddc5cdf82985bf2ab18d48c8f64b9536211"
+    },
+    {
+      "name": "pathology-animation",
+      "category": "content",
+      "path": "skills/content/pathology-animation",
+      "source": "skills/content/pathology-animation",
+      "disposition": "local-created",
+      "file_count": 3,
+      "bytes": 25433,
+      "sha256": "ec5189713e6fd8c0933c3f2607e8396bc810902b58aebe2865f7a198d65e731b"
     },
     {
       "name": "social-media-agent",

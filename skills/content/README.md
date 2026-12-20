@@ -4,6 +4,7 @@
 
 - [content-planner](./content-planner/SKILL.md)：规划栏目、选题、文稿与视频脚本。
 - [deadpan-manual](./deadpan-manual/SKILL.md)：创作中文人类观察、生活讽刺文章与文字卡片。
+- [pathology-animation](./pathology-animation/SKILL.md)：端到端直出疾病/病理机制二维剖面科普动画、统一系列封面与三平台发布包。
 - [social-media-agent](./social-media-agent/SKILL.md)：处理平台适配、发布准备、排期与运营反馈。
 - [video-editor](./video-editor/SKILL.md)：整理素材、剪辑、字幕音频与成片工程交付。
 - [video-preprod-align](./video-preprod-align/SKILL.md)：制作视频前与用户分轮对齐材质世界、视觉隐喻、声音素材与逐镜多维规格书。

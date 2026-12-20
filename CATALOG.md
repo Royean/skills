@@ -74,12 +74,13 @@
 | [family-doctor](skills/health/family-doctor/SKILL.md) | 整理健康资料、检查报告和就医准备 | 本地导入 |
 | [zhiheng](skills/health/zhiheng/SKILL.md) | 通过知衡 MCP 查询和记录健康事项 | 本地导入 |
 
-## 内容与视频（8）
+## 内容与视频（9）
 
 | 技能 | 用途 | 归档方式 |
 | --- | --- | --- |
 | [content-planner](skills/content/content-planner/SKILL.md) | 规划栏目、选题、文稿与视频脚本 | 本地导入 |
 | [deadpan-manual](skills/content/deadpan-manual/SKILL.md) | 创作中文人类观察、生活讽刺文章与文字卡片 | 本地导入 |
+| [pathology-animation](skills/content/pathology-animation/SKILL.md) | 端到端直出疾病/病理机制二维剖面科普动画、统一系列封面与三平台发布包 | 本地新建 |
 | [social-media-agent](skills/content/social-media-agent/SKILL.md) | 处理平台适配、发布准备、排期与运营反馈 | 本地导入 |
 | [video-editor](skills/content/video-editor/SKILL.md) | 整理素材、剪辑、字幕音频与成片工程交付 | 本地导入 |
 | [video-preprod-align](skills/content/video-preprod-align/SKILL.md) | 开工前与用户分轮对齐视频的材质世界、视觉隐喻、声音素材与逐镜多维规格书 | 本地新建 |
