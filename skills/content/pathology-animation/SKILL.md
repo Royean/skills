@@ -10,7 +10,7 @@ description: >-
 
 ## 固定前提与工作区
 
-- **主工程区**：`/Volumes/AgentData/health-visual-pilots/`（共享配乐 `_shared_bgm/`、三平台安全区 `docs/platforms.json`、素材预检 `scripts/preflight_assets.py`、分目录打包 `scripts/package_publish.py`、参考工程 `remakes/minerals-v2/` 与 `13-lumbar-disc-herniation/`）。
+- Royean 的主工程区是 `D:\video_projects\video-creation\videos\health-visual-pilots`。其他机器从 `Royean/video-creation` 工作区定位同一系列。系列内的 `_shared_bgm/`、`docs/platforms.json`、`scripts/` 和 `remakes/minerals-v2/` 分别提供配乐、平台配置、工具和参考工程。
 - **锁定视觉与渲染路线**：采用**二维医学图谱剖面 Canvas + Headless Chromium CDP 管道直出 FFmpeg**（参照 `remakes/minerals-v2/render.cjs`），呈现温和、清晰、无血腥感的医学插画质感；不走 Blender 3D，不依赖 Remotion `openBrowser`。
 - **完整规格参考**：配色、字体、封面参数、音频曲库、6 问审片表与量化验收门槛见 [references/production-spec.md](references/production-spec.md)。
 
@@ -35,7 +35,7 @@ description: >-
 
 ## Step 3：二维连续剖面动画与静音手机审片
 
-1. 渲染前先运行 `python3 /Volumes/AgentData/health-visual-pilots/scripts/preflight_assets.py <episode_dir>` 校验全部位图可读无损坏。
+1. 从健康科普系列根目录运行 `python scripts/preflight_assets.py <episode_dir>` 校验位图。
 2. 按 [references/production-spec.md](references/production-spec.md) 在 `draw.ts` 中实现连续二维剖面动画：
    - 管壁、软骨、纤维环与周边组织绑定同一条变形曲线，近侧组织前唇真实遮挡深处结构，接触暗影、湿润反光与纹理随表面一起运动，消除贴纸悬浮感。
    - 静态背景与微距锁定段严锚定基准坐标（实测位移 `0 px`）；闭塞或静态说明段保持上游脉动、微流或平滑推拉（相邻重复帧 `0` 对）；脉搏与粒子位移对非负流速单调积分。
@@ -51,7 +51,7 @@ description: >-
 2. **生成主图**：调用 `image-generator`（如通过子代理执行，必须启动全新上下文窗口）生成温和、无血腥感的**完整可识别器官或骨骼医学图谱主图**（一眼认出解剖部位 + 局部暖橙/金色病灶高亮；严格零文字、零箭头、零引线、零边框，深青蓝暗底 `#0b1922`）。
 3. **脚本合成**：调用本技能内置脚本 [scripts/render_series_cover.py](scripts/render_series_cover.py) 一次性合成 `3:4`（`1080×1440`，小红书与抖音）与 `16:9`（`1920×1080`，主视觉与标题落于居中 `1440×1080` 4:3 安全区，B 站）封面：
    ```bash
-   python3 /Users/jiewei/Desktop/HomeRepo/repos/Royean/skills/skills/content/pathology-animation/scripts/render_series_cover.py \
+   python <技能目录>/scripts/render_series_cover.py \
      --art <主图路径> \
      --eyebrow "<部位或病名>  /  机制图解" \
      --line1 "<第一行主标题>" \
@@ -70,7 +70,7 @@ description: >-
 2. 执行确定性量化验收（参照 `remakes/minerals-v2/verify_edition.py`）：
    - `ffprobe` 校验分辨率、帧率、色彩标签、章节，以及三版 `audio_packet_sha256` 100% 一致；
    - 解码抽测静态解剖区 `max_shift_px == 0`、相邻重复帧 `0` 对、动作与乐句峰值最大误差 `< 16.7 ms`（半帧）。
-3. 运行 `python3 /Volumes/AgentData/health-visual-pilots/scripts/package_publish.py <episode_dir>`（或等价打包脚本）物理隔离 `out/publish/{xiaohongshu,douyin,bilibili}/` 与 `out/preview/`，并同步更新 `out/preview/` 下的压缩包（确保最新封面与文案写入 ZIP，无陈旧版本残留）。
+3. 从健康科普系列根目录运行 `python scripts/package_publish.py <episode_dir>`（或等价打包脚本）物理隔离 `out/publish/{xiaohongshu,douyin,bilibili}/` 与 `out/preview/`，并同步更新 `out/preview/` 下的压缩包（确保最新封面与文案写入 ZIP，无陈旧版本残留）。
 4. 编写三平台专属 `post_copy.md`：公开发布文案保持干净可直接复制（标题 + 机制正文 + 就医红旗 + 5 个精准 Tag），CC-BY 4.0 曲目署名保留在 MP4 `comment`、`SOURCES.md` 与 `beat_sync_qc.md`，不混入公开平台正文（除非用户明确要求）。
 5. 清理 `.render-tmp*` 与中间 `.wav`，确认 `out/` 根目录仅含 `publish/` 与 `preview/`。
 6. 回复用户时直接内嵌新版封面图，给出可复制的标题、Tag、正文，并附成片、封面、文案与 ZIP 的绝对路径链接。未获明确指令前只交付本地包或存草稿，不代点正式发布。
@@ -79,6 +79,6 @@ description: >-
 
 ## Step 6：发布后归档（用户确认已发布时执行）
 
-用户明确告知某平台已正式发布后，配合 `social-publishing` 按标准结构归档至 `/Volumes/AgentData/archives/已发布视频/<YYYY-MM-DD>_<期号>_<短名>/`，写入 `ARCHIVE_RECORD.md` 与 `SHA256SUMS`，并同步更新 `Royean/personal-media-docs/README.md` 与制作排期表（仅更新已确认发布的对应平台）。
+用户确认某平台已正式发布后，配合 `social-publishing` 在 Windows 的 `D:\video_projects\archives\已发布视频` 按日期、期号和短名归档，写入 `ARCHIVE_RECORD.md` 与 `SHA256SUMS`。同步更新 `Royean/video-creation` 的单集记录和视频目录，仅登记用户已确认的平台。
 
 **完成判据**：归档目录文件清单与 `SHA256SUMS` 校验 100% 匹配，台账记录准确无误。

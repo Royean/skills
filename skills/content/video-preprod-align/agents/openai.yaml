@@ -1,4 +1,5 @@
 interface:
-  display_name: "视频前期多维对齐"
-  short_description: "Grilling 风格的前期视频对齐工作坊，通过多轮选择题与强推荐走完 8 大导演决策树，直到彻底对齐并输出 VIDEO_DIRECTOR_SPEC.md"
-  default_prompt: "使用 $video-preprod-align，结合我要做的视频主题和大致内容，像 grilling 一样通过多轮选择题和推荐方案与我深度对齐每个画面的各个维度，直到完全对齐后输出 VIDEO_DIRECTOR_SPEC.md。"
+  display_name: 视频前期对齐
+  short_description: 兼容旧调用，使用 video-visual-craft 前期流程。
+policy:
+  allow_implicit_invocation: false

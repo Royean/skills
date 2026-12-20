@@ -72,8 +72,8 @@
       "source": "skills/content/pathology-animation",
       "disposition": "local-created",
       "file_count": 3,
-      "bytes": 25433,
-      "sha256": "ec5189713e6fd8c0933c3f2607e8396bc810902b58aebe2865f7a198d65e731b"
+      "bytes": 25583,
+      "sha256": "4673c9f5a6892072dd49d52a2c7be62d6e308a0a31cfbc76530d232252b83d3a"
     },
     {
       "name": "social-media-agent",
@@ -102,8 +102,8 @@
       "source": "skills/content/video-preprod-align",
       "disposition": "local-created",
       "file_count": 3,
-      "bytes": 17018,
-      "sha256": "caa567bd462eef6558de8e7ee2b9c1830f20d05b97ee9dd82f6984cca3200e9b"
+      "bytes": 692,
+      "sha256": "4fda634990a2f6514efc198077ddabbcb45bd36efd2e11bcc774cc1be42fa16c"
     },
     {
       "name": "video-shotcraft",
@@ -131,9 +131,9 @@
       "path": "skills/content/video-visual-craft",
       "source": "skills/content/video-visual-craft",
       "disposition": "local-created",
-      "file_count": 5,
-      "bytes": 44054,
-      "sha256": "eeefc0905a8775b2a094af193d808104d370c292eaffcd5ed571e62c1614401e"
+      "file_count": 7,
+      "bytes": 66144,
+      "sha256": "40e67ebb00f9b9bda398c6b41e78c88d6fdd292b0f4e5eb71c056575881e61f9"
     },
     {
       "name": "ask-matt",

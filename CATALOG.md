@@ -83,10 +83,10 @@
 | [pathology-animation](skills/content/pathology-animation/SKILL.md) | 端到端直出疾病/病理机制二维剖面科普动画、统一系列封面与三平台发布包 | 本地新建 |
 | [social-media-agent](skills/content/social-media-agent/SKILL.md) | 处理平台适配、发布准备、排期与运营反馈 | 本地导入 |
 | [video-editor](skills/content/video-editor/SKILL.md) | 整理素材、剪辑、字幕音频与成片工程交付 | 本地导入 |
-| [video-preprod-align](skills/content/video-preprod-align/SKILL.md) | 开工前与用户分轮对齐视频的材质世界、视觉隐喻、声音素材与逐镜多维规格书 | 本地新建 |
+| [video-preprod-align](skills/content/video-preprod-align/SKILL.md) | 旧调用兼容入口，使用 video-visual-craft 的前期对齐流程 | 本地新建 |
 | [video-shotcraft](skills/content/video-shotcraft/SKILL.md) | 用真实页面、镜头配方与 Remotion 制作产品视频 | 本地导入 |
 | [video-talkcraft](skills/content/video-talkcraft/SKILL.md) | 将中文口播稿与成品配音制作为 Remotion 视频 | 本地导入 |
-| [video-visual-craft](skills/content/video-visual-craft/SKILL.md) | 14 维视频画面导演标准、参考片深拆、PBR 去 UI 化电影质感管线与 6 问评审 | 本地新建 |
+| [video-visual-craft](skills/content/video-visual-craft/SKILL.md) | 前期导演对齐、14 维画面标准、参考片拆解与审片 | 本地新建 |
 
 ## 产品与项目（4）
 

@@ -9,6 +9,7 @@ Hiragino Sans GB bottom guide line) without requiring Chromium or Remotion.
 from __future__ import annotations
 
 import argparse
+import os
 from pathlib import Path
 from typing import Sequence
 
@@ -47,9 +48,16 @@ def load_font(spec: tuple[str, tuple[str, str], int], size: int) -> ImageFont.Fr
             return ImageFont.truetype(path, size=size, index=fallback_idx)
         except OSError:
             pass
-    for alt in ("/System/Library/Fonts/STHeiti Medium.ttc", "/System/Library/Fonts/Supplemental/Arial Unicode.ttf"):
+    windows_fonts = Path(os.environ.get("WINDIR", "C:/Windows")) / "Fonts"
+    windows_candidates = ("simsun.ttc", "msyhbd.ttc") if spec == SONGTI_SPEC else ("msyhbd.ttc", "simhei.ttf")
+    alternatives = (
+        *(windows_fonts / filename for filename in windows_candidates),
+        Path("/System/Library/Fonts/STHeiti Medium.ttc"),
+        Path("/System/Library/Fonts/Supplemental/Arial Unicode.ttf"),
+    )
+    for alt in alternatives:
         if Path(alt).exists():
-            return ImageFont.truetype(alt, size=size)
+            return ImageFont.truetype(str(alt), size=size)
     raise FileNotFoundError(f"No usable CJK font found for {spec}")
 
 

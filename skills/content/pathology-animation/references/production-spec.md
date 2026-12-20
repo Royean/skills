@@ -25,7 +25,7 @@
 
 ## 3. 画内标注与三平台几何安全区
 
-三平台像素安全区以 `/Volumes/AgentData/health-visual-pilots/docs/platforms.json` 为准（核心摘要如下，执行时直接读取该 JSON）：
+三平台像素安全区以健康科普系列内的 `docs/platforms.json` 为准（核心摘要如下，执行时直接读取该 JSON）：
 
 | 平台 | 画幅与帧率 | 舞台区（stage） | 底部留白上限 | 标注右界 | 封面安全区 |
 | --- | --- | --- | --- | --- | --- |
@@ -53,7 +53,7 @@
 
 ## 5. 配乐曲库、混音与节拍对齐门槛
 
-优先选用真实录音棚录音（共享目录 `/Volumes/AgentData/health-visual-pilots/_shared_bgm/`），避免 General MIDI 与机械鼓点循环：
+优先选用真实录音棚录音（健康科普系列内的 `_shared_bgm/`），避免 General MIDI 与机械鼓点循环：
 
 | 情绪定位 | 曲目与作者 | 来源链接（CC BY 4.0） | 适用场景 |
 | --- | --- | --- | --- |

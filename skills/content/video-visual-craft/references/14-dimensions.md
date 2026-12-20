@@ -66,8 +66,9 @@
 ## 第二部分：7 大电影级画面美学维度
 
 ### 8. 光影、深度与空气感
-- **贴地接触影与双层投影**：任何置于台面、地板、黑板上的道具必须同时具备紧贴接触暗影（Contact Shadow）与方向软投影（3D 场景须配合 `ShadowMaterial` 受影面与内腔 Baked AO）；金属道具必须配带深黑负补光旗板（Negative Fill）的棚拍 HDRI 才能拉出雕塑级明暗过渡。
-- **真实表面微结构与倒角**：禁止纯色常数材质和刀切 90° `BoxGeometry` 拼接。背景底板与 3D 物体均需绑定实拍高清 PBR 贴图（含派生 `bumpMap`/`roughnessMap`），核心实体外壳使用带倒角（`bevelEnabled: true`）的 `ExtrudeGeometry` 或 `LatheGeometry` 抓出边缘高光。
+- **先关平光，敢留阴影**：遵循罗杰·迪金斯布光观与 MIT 材质照明研究，严禁堆叠高强度 `AmbientLight` / `HemisphereLight` 把暗部无差别刷白。先关掉假环境平光，用带明确来向、冷暖对比与距离衰减的主光唤醒表面质感，并让墙角、底面与背光区自然沉暗。
+- **贴地接触影、实时 GTAO 与空间倒影**：任何置于台面、地板、黑板上的道具必须具备紧贴接触暗影（Contact Shadow）、实时 GTAO/Baked AO 接缝压暗与方向软投影（3D 场景须配合 `ShadowMaterial` 受影面）；金属道具配带深黑负补光旗板（Negative Fill）的棚拍 HDRI，潮湿或光滑平面开启实时倒影。
+- **同源多通道磨损纹理与倒角（零增面优先）**：禁止纯色常数材质和刀切 90° `BoxGeometry` 拼接。遵循微软 2001 真实感实验结论，不盲目堆面数，优先用同一道划痕/掉漆/水渍/织物褶皱同步驱动 `map`、`normalMap`、`roughnessMap` 与 `metalnessMap`，配合带倒角（`bevelEnabled: true`）的 `ExtrudeGeometry` 或 `LatheGeometry` 抓出边缘高光。
 - **物理去 UI 化与光学空气融合**：禁止悬浮网页圆角胶囊、装饰英文顶栏与 Emoji，所有文案必须物理化（如四铆钉拉丝铭牌激光蚀刻、粉笔噪点蚀刻、复古磨损红章）；最顶层统一覆盖 `5%` 左右高频高斯胶片微颗粒与柔和暗角，把 2D 与 3D 焊进同一光学平面。具体工程实现见 [photoreal-pbr-pipeline.md](./photoreal-pbr-pipeline.md)。
 
 ### 9. 视线引导与信息退让
